@@ -54,6 +54,8 @@ const en = {
     "renseign": "Fill in the fields to continue...", 
 };
 
+const langages = JSON.parse(localStorage.getItem('langages')) || []; 
+
 function script(data) {
 
 let timerInterval;
@@ -311,7 +313,6 @@ setting.addEventListener('click', (e)=>{
 
 
 let score =  document.getElementById('score')
-const langages = JSON.parse(localStorage.getItem('langages')) || []; 
 let jsonLang = ''
 if (langages[0].langue === "fr") {
     jsonLang = '../french.json'
